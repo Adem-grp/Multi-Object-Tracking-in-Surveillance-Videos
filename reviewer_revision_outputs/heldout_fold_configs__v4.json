@@ -1,0 +1,222 @@
+{
+  "avenue": {
+    "bytetrack": {
+      "conf": 0.01,
+      "iou": 0.6,
+      "params": {
+        "track_high_thresh": 0.4,
+        "track_buffer": 40,
+        "match_thresh": 0.9
+      },
+      "tuned_on": [
+        "UCSD",
+        "shanghai",
+        "gmot"
+      ],
+      "confidence_has_no_effect_on_accuracy": true,
+      "stage1_mean_HOTA": 40.52,
+      "stage2_mean_HOTA": 41.32
+    },
+    "ocsort": {
+      "conf": 0.2,
+      "iou": 0.5,
+      "params": {
+        "det_thresh": 0.3,
+        "max_age": 20,
+        "min_hits": 1,
+        "iou_threshold": 0.2
+      },
+      "tuned_on": [
+        "UCSD",
+        "shanghai",
+        "gmot"
+      ],
+      "confidence_has_no_effect_on_accuracy": true,
+      "stage1_mean_HOTA": 36.38,
+      "stage2_mean_HOTA": 39.89
+    },
+    "deepsort": {
+      "conf": 0.3,
+      "iou": 0.5,
+      "params": {
+        "max_dist": 0.2,
+        "max_age": 30,
+        "n_init": 1,
+        "max_iou_dist": 0.9
+      },
+      "tuned_on": [
+        "UCSD",
+        "shanghai",
+        "gmot"
+      ],
+      "confidence_has_no_effect_on_accuracy": false,
+      "stage1_mean_HOTA": 39.72,
+      "stage2_mean_HOTA": 40.33
+    }
+  },
+  "UCSD": {
+    "bytetrack": {
+      "conf": 0.01,
+      "iou": 0.6,
+      "params": {
+        "track_high_thresh": 0.5,
+        "track_buffer": 20,
+        "match_thresh": 0.8
+      },
+      "tuned_on": [
+        "avenue",
+        "shanghai",
+        "gmot"
+      ],
+      "confidence_has_no_effect_on_accuracy": true,
+      "stage1_mean_HOTA": 44.22,
+      "stage2_mean_HOTA": 45.37
+    },
+    "ocsort": {
+      "conf": 0.2,
+      "iou": 0.7,
+      "params": {
+        "det_thresh": 0.4,
+        "max_age": 20,
+        "min_hits": 1,
+        "iou_threshold": 0.6
+      },
+      "tuned_on": [
+        "avenue",
+        "shanghai",
+        "gmot"
+      ],
+      "confidence_has_no_effect_on_accuracy": true,
+      "stage1_mean_HOTA": 41.6,
+      "stage2_mean_HOTA": 44.36
+    },
+    "deepsort": {
+      "conf": 0.4,
+      "iou": 0.7,
+      "params": {
+        "max_dist": 0.1,
+        "max_age": 30,
+        "n_init": 3,
+        "max_iou_dist": 0.9
+      },
+      "tuned_on": [
+        "avenue",
+        "shanghai",
+        "gmot"
+      ],
+      "confidence_has_no_effect_on_accuracy": false,
+      "stage1_mean_HOTA": 38.3,
+      "stage2_mean_HOTA": 40.23
+    }
+  },
+  "shanghai": {
+    "bytetrack": {
+      "conf": 0.01,
+      "iou": 0.6,
+      "params": {
+        "track_high_thresh": 0.4,
+        "track_buffer": 20,
+        "match_thresh": 0.8
+      },
+      "tuned_on": [
+        "avenue",
+        "UCSD",
+        "gmot"
+      ],
+      "confidence_has_no_effect_on_accuracy": true,
+      "stage1_mean_HOTA": 39.61,
+      "stage2_mean_HOTA": 41.28
+    },
+    "ocsort": {
+      "conf": 0.2,
+      "iou": 0.7,
+      "params": {
+        "det_thresh": 0.3,
+        "max_age": 20,
+        "min_hits": 1,
+        "iou_threshold": 0.6
+      },
+      "tuned_on": [
+        "avenue",
+        "UCSD",
+        "gmot"
+      ],
+      "confidence_has_no_effect_on_accuracy": true,
+      "stage1_mean_HOTA": 35.24,
+      "stage2_mean_HOTA": 39.23
+    },
+    "deepsort": {
+      "conf": 0.3,
+      "iou": 0.7,
+      "params": {
+        "max_dist": 0.1,
+        "max_age": 30,
+        "n_init": 3,
+        "max_iou_dist": 0.9
+      },
+      "tuned_on": [
+        "avenue",
+        "UCSD",
+        "gmot"
+      ],
+      "confidence_has_no_effect_on_accuracy": false,
+      "stage1_mean_HOTA": 35.84,
+      "stage2_mean_HOTA": 38.4
+    }
+  },
+  "gmot": {
+    "bytetrack": {
+      "conf": 0.01,
+      "iou": 0.5,
+      "params": {
+        "track_high_thresh": 0.5,
+        "track_buffer": 20,
+        "match_thresh": 0.8
+      },
+      "tuned_on": [
+        "avenue",
+        "UCSD",
+        "shanghai"
+      ],
+      "confidence_has_no_effect_on_accuracy": true,
+      "stage1_mean_HOTA": 53.32,
+      "stage2_mean_HOTA": 54.36
+    },
+    "ocsort": {
+      "conf": 0.2,
+      "iou": 0.7,
+      "params": {
+        "det_thresh": 0.4,
+        "max_age": 20,
+        "min_hits": 1,
+        "iou_threshold": 0.6
+      },
+      "tuned_on": [
+        "avenue",
+        "UCSD",
+        "shanghai"
+      ],
+      "confidence_has_no_effect_on_accuracy": true,
+      "stage1_mean_HOTA": 49.54,
+      "stage2_mean_HOTA": 52.55
+    },
+    "deepsort": {
+      "conf": 0.4,
+      "iou": 0.7,
+      "params": {
+        "max_dist": 0.1,
+        "max_age": 30,
+        "n_init": 3,
+        "max_iou_dist": 0.9
+      },
+      "tuned_on": [
+        "avenue",
+        "UCSD",
+        "shanghai"
+      ],
+      "confidence_has_no_effect_on_accuracy": false,
+      "stage1_mean_HOTA": 47.74,
+      "stage2_mean_HOTA": 49.51
+    }
+  }
+}
