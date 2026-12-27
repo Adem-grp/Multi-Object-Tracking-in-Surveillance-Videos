@@ -154,7 +154,7 @@ def run(source, save_video=False):
         t_start = time.perf_counter()
         # detection inference
         
-        results = model.predict(frame, conf=Conf, iou=IOU, imgsz=Imgsz, verbose=False, augment=True,device=Device)
+        results = model.predict(frame, conf=Conf, iou=IOU, imgsz=Imgsz, verbose=False, augment=False,device=Device)
         dets = []
         if results[0].boxes is not None and len(results[0].boxes):
             boxes = results[0].boxes.xyxy.cpu().numpy()
